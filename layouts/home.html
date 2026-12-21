@@ -1,0 +1,29 @@
+{{ define "main" }}
+<section class="intro">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</section>
+
+{{- with site.GetPage "/portfolio-items" }}
+<section class="strip" aria-label="Photos">
+  <ul class="strip-track" tabindex="0" aria-label="Photos, scrollable">
+    {{- /* The band logo leads, as on the old site; then newest first. */}}
+    {{- $logo := site.GetPage "/portfolio-items/drews-blues-band-logo" }}
+    {{- range $i, $p := (slice $logo) | append (complement (slice $logo) .RegularPages.ByDate.Reverse) }}
+    {{- $f := index .Params.images 0 }}
+    <li><a href="{{ .RelPermalink }}">{{ partial "picture.html" (dict "img" (.Resources.Get $f.src) "alt" "" "width" 200 "crop" 0.75 "lazy" (gt $i 3)) }}<span>{{ .Title }}</span></a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+
+<div class="columns">
+  <div class="main-column">
+    {{- range first 3 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+    {{ partial "post.html" (dict "page" . "single" false) }}
+    {{- end }}
+    <p class="more"><a href="/news/">More news</a></p>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

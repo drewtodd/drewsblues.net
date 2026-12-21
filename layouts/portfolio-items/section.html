@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="card">
+  <h1>{{ .Title }}</h1>
+  <ul class="gallery gallery-titled">
+    {{- range .RegularPages.ByDate.Reverse }}
+    {{- $f := index .Params.images 0 }}
+    <li><a href="{{ .RelPermalink }}">{{ partial "picture.html" (dict "img" (.Resources.Get $f.src) "alt" "" "width" 300 "crop" 0.75) }}<span>{{ .Title }}</span></a></li>
+    {{- end }}
+  </ul>
+</div>
+{{ end }}

@@ -1,0 +1,12 @@
+{{- /* Returns {upcoming (soonest first), past (newest first)} from
+     data/shows.yaml, each show with its venue as .place and time as .when. */}}
+{{- $today := (time.In "America/Los_Angeles" now).Format "2006-01-02" }}
+{{- $up := slice }}{{ $past := slice }}
+{{- range hugo.Data.shows }}
+  {{- $day := time.Format "2006-01-02" .date }}
+  {{- $place := index hugo.Data.venues .venue }}
+  {{- if not $place }}{{ errorf "data/shows.yaml: show on %s has unknown venue %q (add it to data/venues.yaml)" $day .venue }}{{ end }}
+  {{- $s := merge . (dict "date" $day "place" $place "when" (time.AsTime (printf "%sT%s:00" $day .time))) }}
+  {{- if ge $day $today }}{{ $up = $up | append $s }}{{ else }}{{ $past = $past | append $s }}{{ end }}
+{{- end }}
+{{- return dict "upcoming" (sort $up "when") "past" (sort $past "when" "desc") }}

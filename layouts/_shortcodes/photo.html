@@ -1,0 +1,9 @@
+{{- /* photo src alt [align=left|right|center] [square=true] [caption] */}}
+{{- $img := .Page.Resources.Get (.Get "src") }}
+{{- if not $img }}{{ errorf "%s: photo %q not found" .Position (.Get "src") }}{{ end }}
+{{- $align := .Get "align" }}
+{{- $w := cond (eq (.Get "square") "true") 150 (cond (or (eq $align "left") (eq $align "right")) 240 640) }}
+<figure class="photo{{ with $align }} photo-{{ . }}{{ end }}">
+  <a href="{{ partial "full.html" $img }}">{{ partial "picture.html" (dict "img" $img "alt" (.Get "alt") "width" $w "square" (eq (.Get "square") "true")) }}</a>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

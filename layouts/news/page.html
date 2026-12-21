@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="columns">
+  <div class="main-column">
+    {{ partial "post.html" (dict "page" . "single" true) }}
+    <nav class="pager" aria-label="Posts">
+      {{- with .PrevInSection }}<a href="{{ .RelPermalink }}" rel="prev">Older: {{ .Title }}</a>{{ end }}
+      {{- with .NextInSection }}<a href="{{ .RelPermalink }}" rel="next">Newer: {{ .Title }}</a>{{ end }}
+    </nav>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

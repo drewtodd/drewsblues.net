@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="card">
+  <h1>{{ .Title }}</h1>
+  <div class="prose">{{ .Content }}</div>
+  {{- partial "gallery.html" (dict "page" . "first" false) }}
+  <p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Monday, January 2, 2006" }}</time></p>
+  <p><a href="/portfolio-gallery/show-gallery/">All photos</a></p>
+</article>
+{{ end }}

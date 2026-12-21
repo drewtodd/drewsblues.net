@@ -1,0 +1,11 @@
+{{- /* One show's details. Context: a show from shows-data.html. */}}
+{{- $v := .place }}
+<p class="show-line"><time datetime="{{ .date }}">{{ .when.Format "Monday, January 2, 2006" }}</time>, {{ .when.Format "3:04pm" }}{{ with .with }}<br>Playing with: <strong>{{ . }}</strong>{{ end }}</p>
+<p>{{ with $v.url }}<a href="{{ . }}">{{ $v.name }}</a>{{ else }}{{ $v.name }}{{ end }}, {{ $v.city }}, {{ $v.state }}
+{{- with $v.address }}<br><a href="https://www.google.com/maps/search/?api=1&amp;query={{ printf "%s, %s, %s" $v.name . $v.city | urlquery }}">{{ . }}<span class="visually-hidden"> (map)</span></a>{{ end }}
+{{- with $v.phone }}<br>Venue phone: {{ . }}{{ end }}
+{{- with .ages }}<br>Ages: {{ . }}{{ end }}
+{{- with .price }}<br>Admission: {{ . }}{{ end }}</p>
+{{- with .notes }}<div>{{ . | $.page.RenderString (dict "display" "block") }}</div>{{ end }}
+{{- with .tickets }}<p><a href="{{ . }}">Buy tickets</a></p>{{ end }}
+{{- with .link }}<p><a href="{{ . }}">More information</a></p>{{ end }}

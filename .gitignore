@@ -1,0 +1,22 @@
+# Hugo build output and cache
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# QA reports (Lighthouse CI)
+/.lighthouse-report/
+/.lighthouseci/
+
+# Cloudflare Wrangler local state and local secrets — never commit these
+/.wrangler/
+.dev.vars*
+
+# Node (tools run via npx only; there is no package.json)
+node_modules/
+
+# OS
+.DS_Store
+._*
+
+# Local design source, not published
+/design/

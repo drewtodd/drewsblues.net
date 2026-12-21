@@ -1,3 +1,0 @@
-{{ $sass := resources.Get "scss/main.scss" }}
-{{ $css := $sass | css.Sass }}
-<link rel="stylesheet" href="{{ $css.Permalink }}">

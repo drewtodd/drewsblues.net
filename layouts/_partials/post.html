@@ -1,0 +1,21 @@
+{{- /* A news post card. dict: page, single (bool). */}}
+{{- with .page }}
+<article class="card post">
+  {{- with .Params.video }}{{ partial "video.html" (dict "id" . "title" ($.page.Params.videoTitle | default $.page.Title)) }}{{ end }}
+  {{- if $.single }}<h1>{{ .Title }}</h1>{{ else }}<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+  {{- partial "gallery.html" (dict "page" . "first" (not $.single)) }}
+  {{- $slug := .File.ContentBaseName }}
+  {{- $shows := where hugo.Data.shows "post" $slug }}
+  {{- if $shows }}
+  {{- $all := partialCached "shows-data.html" . }}
+  <section class="show-details">
+    {{- if $.single }}<h2>Show details</h2>{{ else }}<h3>Show details</h3>{{ end }}
+    {{- range sort (where ($all.upcoming | append $all.past) "post" $slug) "when" }}
+    <div class="show-detail">{{ partial "show.html" (merge . (dict "page" $.page)) }}</div>
+    {{- end }}
+  </section>
+  {{- end }}
+  <p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Monday, January 2, 2006" }}</time></p>
+</article>
+{{- end }}

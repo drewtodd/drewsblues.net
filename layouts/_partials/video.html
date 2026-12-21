@@ -1,0 +1,11 @@
+{{- /* dict: id, title. A local thumbnail linking to YouTube; site.js swaps in
+     the player on click, so nothing loads from YouTube until asked. */}}
+{{- $img := resources.Get (printf "video/%s.jpg" .id) }}
+{{- if not $img }}{{ errorf "No thumbnail for video %s: save one as assets/video/%s.jpg" .id .id }}{{ end }}
+<div class="video">
+  <a href="https://www.youtube.com/watch?v={{ .id }}" data-video="{{ .id }}" data-title="{{ .title }}">
+    {{ partial "picture.html" (dict "img" $img "alt" "" "width" 560 "crop" 0.5625) }}
+    <span class="video-play" aria-hidden="true"></span>
+    <span class="visually-hidden">Watch video: {{ .title }}</span>
+  </a>
+</div>
