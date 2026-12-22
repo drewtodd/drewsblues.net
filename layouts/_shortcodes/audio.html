@@ -1,0 +1,4 @@
+{{- $a := .Page.Resources.Get (.Get "src") }}
+{{- if not $a }}{{ errorf "%s: audio %q not found" .Position (.Get "src") }}{{ end }}
+<audio controls preload="none" src="{{ $a.RelPermalink }}" title="{{ .Get "title" }}"></audio>
+<p><a href="{{ $a.RelPermalink }}" download>Download “{{ .Get "title" }}” (MP3)</a></p>

@@ -1,0 +1,17 @@
+{{- /* Responsive image. dict: img (resource), alt, width (CSS px shown),
+     square (bool), lazy (default true). */}}
+{{- $w := .width }}{{ $img := .img }}
+{{- $big := math.Min (mul $w 2) $img.Width | int }}{{ $small := math.Min $w $img.Width | int }}
+{{- $spec := "%dx webp" }}
+{{- if .square }}{{ $big = math.Min $big $img.Height | int }}{{ $small = math.Min $small $big | int }}{{ end }}
+{{- $a := "" }}{{ $b := "" }}
+{{- if .square }}
+  {{- $a = $img.Fill (printf "%dx%d webp Center" $small $small) }}{{ $b = $img.Fill (printf "%dx%d webp Center" $big $big) }}
+{{- else if .crop }}
+  {{- $h := mul $small .crop | int }}{{ $hb := mul $big .crop | int }}
+  {{- $a = $img.Fill (printf "%dx%d webp Center" $small $h) }}{{ $b = $img.Fill (printf "%dx%d webp Center" $big $hb) }}
+{{- else }}
+  {{- $a = $img.Resize (printf "%dx webp" $small) }}{{ $b = $img.Resize (printf "%dx webp" $big) }}
+{{- end -}}
+<img src="{{ $a.RelPermalink }}"{{ if gt $b.Width $a.Width }} srcset="{{ $a.RelPermalink }} {{ $a.Width }}w, {{ $b.RelPermalink }} {{ $b.Width }}w" sizes="(max-width: {{ $w }}px) 100vw, {{ $w }}px"{{ end }} width="{{ $a.Width }}" height="{{ $a.Height }}" alt="{{ .alt }}"{{ if ne .lazy false }} loading="lazy"{{ end }} decoding="async">
+{{- /**/ -}}

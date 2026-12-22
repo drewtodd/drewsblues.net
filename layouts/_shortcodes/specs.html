@@ -1,0 +1,10 @@
+{{- /* One "Label :: value" per line; " / " in a value starts a new line. */}}
+<table class="specs">
+  <caption>{{ .Get "caption" }}</caption>
+  <tbody>
+    {{- range split (trim .Inner "\n") "\n" }}
+    {{- $kv := split . " :: " }}
+    <tr><th scope="row">{{ index $kv 0 }}</th><td>{{ range $i, $l := split (index $kv 1) " / " }}{{ if $i }}<br>{{ end }}{{ $l | $.Page.RenderString }}{{ end }}</td></tr>
+    {{- end }}
+  </tbody>
+</table>

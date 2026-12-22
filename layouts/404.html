@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="card">
+  <h1>Page not found</h1>
+  <div class="prose">
+    <p>We can’t find the page you asked for. It may have moved, or the address may have a typo. Try one of these instead:</p>
+    <ul>
+      <li><a href="/">Home</a></li>
+      {{- range site.Menus.main }}
+      <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+      {{- end }}
+      <li><a href="/news/">News</a></li>
+    </ul>
+  </div>
+</div>
+{{ end }}

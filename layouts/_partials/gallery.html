@@ -1,0 +1,18 @@
+{{- /* The page's front matter images, each linked to a large copy.
+     dict: page, first (bool: only the first image, with a link to the rest). */}}
+{{- $page := .page }}
+{{- with $page.Params.images }}
+{{- $all := len . }}
+{{- $show := cond $.first (first 1 .) . }}
+{{- $one := eq (len $show) 1 }}
+<ul class="gallery{{ if $one }} gallery-one{{ end }}">
+  {{- range $show }}
+  {{- $img := $page.Resources.Get .src }}
+  {{- if not $img }}{{ errorf "%s: image %q not found" $page.File.Path .src }}{{ end }}
+  <li><a href="{{ partial "full.html" $img }}">{{ partial "picture.html" (dict "img" $img "alt" .alt "width" (cond $one 640 300)) }}</a></li>
+  {{- end }}
+</ul>
+{{- if and $.first (gt $all 1) }}
+<p><a href="{{ $page.RelPermalink }}">See all {{ $all }} photos<span class="visually-hidden">: {{ $page.Title }}</span></a></p>
+{{- end }}
+{{- end }}

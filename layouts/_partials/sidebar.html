@@ -1,0 +1,18 @@
+{{- $shows := partialCached "shows-data.html" . }}
+<aside class="sidebar" aria-labelledby="sidebar-shows">
+  <h2 id="sidebar-shows">Upcoming Shows</h2>
+  <div data-upcoming>
+    <p data-no-shows{{ if $shows.upcoming }} hidden{{ end }}>{{ site.Params.no_shows }}</p>
+    {{- with $shows.upcoming }}
+    <ul>
+      {{- range . }}
+      <li data-show-date="{{ .date }}">
+        <time datetime="{{ .date }}">{{ .when.Format "Mon, Jan 2" }}</time>
+        {{ with .with }}{{ . }}<br>{{ end }}{{ .place.name }}, {{ .place.city }}
+      </li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </div>
+  <p><a href="/shows/">All shows</a></p>
+</aside>

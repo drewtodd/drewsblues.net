@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{- $shows := partialCached "shows-data.html" . }}
+<article class="card">
+  <h1>{{ .Title }}</h1>
+  <div class="prose">{{ .Content }}</div>
+  <div data-upcoming>
+    <p data-no-shows{{ if $shows.upcoming }} hidden{{ end }}>{{ site.Params.no_shows }}</p>
+    {{- with $shows.upcoming }}
+    <ul class="shows">
+      {{- range . }}
+      <li data-show-date="{{ .date }}">{{ partial "show.html" (merge . (dict "page" $)) }}
+        {{- with .post }}{{ with site.GetPage (printf "/news/%s" .) }}<p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </div>
+
+  <h2>Past performances</h2>
+  <div class="table-scroll" role="region" aria-label="Past performances" tabindex="0">
+  <table class="past-shows">
+    <thead><tr><th scope="col">Date</th><th scope="col">Playing with</th><th scope="col">Venue</th><th scope="col">City</th></tr></thead>
+    <tbody>
+      {{- range $shows.past }}
+      <tr>
+        <td><time datetime="{{ .date }}">{{ .when.Format "Jan 2, 2006" }}</time><br>{{ .when.Format "3:04pm" }}</td>
+        <td>{{ .with | default "—" }}</td>
+        <td>{{ with .place.url }}<a href="{{ . }}">{{ end }}{{ .place.name }}{{ if .place.url }}</a>{{ end }}
+          {{- with .post }}{{ with site.GetPage (printf "/news/%s" .) }}<br><a href="{{ .RelPermalink }}">Read the post<span class="visually-hidden">: {{ .Title }}</span></a>{{ end }}{{ end }}
+          {{- with .notes }}<br>{{ . | $.RenderString }}{{ end }}
+          {{- with .link }}<br><a href="{{ . }}">More information</a>{{ end }}</td>
+        <td>{{ .place.city }}, {{ .place.state }}</td>
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+  </div>
+</article>
+{{ end }}

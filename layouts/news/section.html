@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{- $pg := .Paginate (where site.RegularPages "Section" "news") }}
+<div class="columns">
+  <div class="main-column">
+    <h1 class="list-title">{{ .Title }}{{ if gt $pg.PageNumber 1 }}, page {{ $pg.PageNumber }}{{ end }}</h1>
+    {{- range $pg.Pages }}
+    {{ partial "post.html" (dict "page" . "single" false) }}
+    {{- end }}
+    <nav class="pager" aria-label="News pages">
+      {{- with $pg.Next }}<a href="{{ .URL }}" rel="next">Older posts</a>{{ end }}
+      {{- with $pg.Prev }}<a href="{{ .URL }}" rel="prev">Newer posts</a>{{ end }}
+    </nav>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

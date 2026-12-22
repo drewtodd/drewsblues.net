@@ -1,0 +1,81 @@
+# Addresses from the old WordPress site that no longer have a page of their own.
+# Cloudflare applies the first match. Generated once from the WordPress export.
+
+# Feeds
+/feed /news/index.xml 301
+/feed/ /news/index.xml 301
+/comments/feed/ /news/index.xml 301
+
+# Lists by category, tag, format, and the old home page pagination
+/category/* /news/ 301
+/tag/* /news/ 301
+/type/* /news/ 301
+/author/* /news/ 301
+/page/* /news/ 301
+/news/page/6/ /news/ 301
+/news/page/7/ /news/ 301
+/news/page/8/ /news/ 301
+/news/page/9/ /news/ 301
+/portfolio-gallery/show-gallery/page/* /portfolio-gallery/show-gallery/ 301
+/portfolio-items/ /portfolio-gallery/show-gallery/ 301
+
+# Pages WordPress made for individual photos
+/gear/20120907-072004/ /gear/ 301
+/portfolio-items/drews-blues-band-logo/dbb_400/ /portfolio-items/drews-blues-band-logo/ 301
+/gear/gibson-es-335-front/ /gear/ 301
+/dbb/highres_119241072/ /dbb/ 301
+/gear/img_0620/ /gear/ 301
+/portfolio-items/the-cellar/ker_1934/ /portfolio-items/the-cellar/ 301
+/portfolio-items/75/ker_1934/ /portfolio-items/the-cellar/ 301
+/portfolio-items/the-cellar/ker_1941/ /portfolio-items/the-cellar/ 301
+/portfolio-items/75/ker_1941/ /portfolio-items/the-cellar/ 301
+/portfolio-items/ollie-jax-pub/mg_8649/ /portfolio-items/ollie-jax-pub/ 301
+/portfolio-items/ollie-jax-pub/mg_8801/ /portfolio-items/ollie-jax-pub/ 301
+/gear/20120907-071844/ /gear/ 301
+/portfolio-items/the-orange-county-blues-jam/highres_127752472/ /portfolio-items/the-orange-county-blues-jam/ 301
+/new-show-drews-blues-band-at-whole-foods-market/first-friday/ /new-show-drews-blues-band-at-whole-foods-market/ 301
+/playing-the-cellar-in-san-clemente-this-thursday/cellar_logo/ /playing-the-cellar-in-san-clemente-this-thursday/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166382602/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166436522/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166436922/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166437122/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166437732/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439322/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439562/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439622/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439752/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439892/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166439992/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440142/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440392/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440492/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440592/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440642/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440752/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166440972/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166441412/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/highres_166441462/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/ocbp-sixth-anniversary-jam/olympus-digital-camera/ /portfolio-items/ocbp-sixth-anniversary-jam/ 301
+/portfolio-items/dbb-at-whole-foods-tustin-october-2012/01/ /portfolio-items/dbb-at-whole-foods-tustin-october-2012/ 301
+/portfolio-items/dbb-at-whole-foods-tustin-october-2012/02/ /portfolio-items/dbb-at-whole-foods-tustin-october-2012/ 301
+/portfolio-items/dbb-at-whole-foods-tustin-october-2012/03/ /portfolio-items/dbb-at-whole-foods-tustin-october-2012/ 301
+/portfolio-items/dbb-at-whole-foods-tustin-october-2012/04/ /portfolio-items/dbb-at-whole-foods-tustin-october-2012/ 301
+/playing-the-cellar-in-san-clemente-this-thursday/img_0428/ /playing-the-cellar-in-san-clemente-this-thursday/ 301
+/up-next-whole-foods-tustin-and-bacchus-secret-cellar/autumn-wine-586x388/ /up-next-whole-foods-tustin-and-bacchus-secret-cellar/ 301
+/dbb-back-at-whole-foods-market-tustin/whole_foods_dec7/ /dbb-back-at-whole-foods-market-tustin/ 301
+/dbb/photo-1/ /dbb/ 301
+/dbb/photo-2/ /dbb/ 301
+/dbb/photo-3/ /dbb/ 301
+/dbb/photo-4/ /dbb/ 301
+/dbb-backing-papa-j-at-the-coach-house/papa-j-flyer/ /dbb-backing-papa-j-at-the-coach-house/ 301
+/friday-night-at-whole-foods-market/gramaphoneflyer/ /friday-night-at-whole-foods-market/ 301
+/sunday-afternoon-with-laguna-slim/laguna-slim-chaparosa-2/ /sunday-afternoon-with-laguna-slim/ 301
+/cellar-dwellers-brio/cellardwellers-flyer/ /cellar-dwellers-brio/ 301
+/may-2017-our-place-gig/2017-05-04_16-45-54/ /may-2017-our-place-gig/ 301
+/join-me-and-the-stan-zabek-band-at-cooks-corner-saturday/2ed17b2c00000578-3334496-image-a-22_1448511735289/ /join-me-and-the-stan-zabek-band-at-cooks-corner-saturday/ 301
+/good-times-at-our-place-last-night/let-the-good-times-roll-this-side-up-our-place-2017-05-10/ /good-times-at-our-place-last-night/ 301
+/cooks-corner-in-full-effect-with-the-stan-zabek-band-get-down-here-and-boogie-blues-blog/img_5915/ /cooks-corner-in-full-effect-with-the-stan-zabek-band-get-down-here-and-boogie-blues-blog/ 301
+/this-thursday-night-campus-jax-in-newport-beach/unnamed/ /this-thursday-night-campus-jax-in-newport-beach/ 301
+/huntington-beach-harley-davidson-tonight/free-vector-harley-davidson-logo_091388_harley-davidson_logo/ /huntington-beach-harley-davidson-tonight/ 301
+/portfolio-items/this-side-up-at-the-white-house-in-laguna-beach/live-photo/ /portfolio-items/this-side-up-at-the-white-house-in-laguna-beach/ 301
+/portfolio-items/the-stan-zabek-band/stanzabekband/ /portfolio-items/the-stan-zabek-band/ 301

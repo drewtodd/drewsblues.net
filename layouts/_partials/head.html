@@ -1,0 +1,28 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $pager := "" }}
+{{- if eq .RelPermalink "/news/" }}{{ $n := (.Paginate (where site.RegularPages "Section" "news")).PageNumber }}{{ if gt $n 1 }}{{ $pager = printf ", page %d" $n }}{{ end }}{{ end }}
+{{- $title := cond .IsHome (printf "%s | %s" site.Title site.Params.tagline) (printf "%s%s | %s" .Title $pager site.Title) }}
+{{- $description := .Description | default (cond (eq .Section "news") (.Summary | plainify | htmlUnescape | chomp | truncate 155) "") | default site.Params.description }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ if $pager }}{{ .Paginator.URL | absURL }}{{ else }}{{ .Permalink }}{{ end }}">
+<link rel="preload" href="/fonts/lobster-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/droid-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+{{- $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $js := resources.Get "js/site.js" | js.Build (dict "minify" true "target" "es2019") | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }} news" href="/news/index.xml">
+<meta property="og:type" content="{{ cond (and .IsPage (eq .Section "news")) "article" "website" }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ cond .IsHome site.Title .Title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{- $img := "" }}
+{{- with .Params.images }}{{ $img = $.Resources.Get (index . 0).src }}{{ end }}
+{{- if not $img }}{{ with site.GetPage "/portfolio-items/drews-blues-band-logo" }}{{ $img = .Resources.GetMatch "*.jpg" }}{{ end }}{{ end }}
+{{- with $img }}{{ with .Fit "1200x1200 jpg" }}
+<meta property="og:image" content="{{ .Permalink }}">
+{{- end }}{{ end }}

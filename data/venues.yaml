@@ -1,0 +1,284 @@
+# Venues, referred to by key from shows.yaml.
+
+bacchus-secret-cellar:
+  name: "Bacchus Secret Cellar"
+  address: "6735 Quail Hill"
+  city: "Irvine"
+  state: "CA"
+  zip: "92603"
+  url: "http://www.bacchussecretcellar.com/"
+  phone: "949.502.4600"
+
+boscoes-sports-grill:
+  name: "Boscoe’s Sports Grill"
+  address: "23364 El Toro Rd Lake Forest, CA 92630"
+  city: "Lake Forest"
+  state: "CA"
+  url: "http://www.myspace.com/boscoes"
+  phone: "(949) 859-9351"
+
+brio-tuscany-grille:
+  name: "Brio Tuscany Grille"
+  address: "24050 Camino Del Avion"
+  city: "Dana Point"
+  state: "CA"
+  zip: "92629"
+  url: "http://www.briorestaurant.com"
+  phone: "(949) 443-1476"
+
+campus-jax:
+  name: "Campus Jax"
+  address: "3950 Campus Dr"
+  city: "Newport Beach"
+  state: "CA"
+  zip: "92660"
+  url: "http://campusjax.com"
+  phone: "949.261.6270"
+
+chaparosa-grill:
+  name: "Chaparosa Grill"
+  address: "30271 Golden Lantern Ste D"
+  city: "Laguna Niguel"
+  state: "CA"
+  zip: "92677"
+  url: "http://www.chaparosa.com/"
+  phone: "(949) 363-9888"
+
+city-of-mission-viejo-civic-center-plaza:
+  name: "City of Mission Viejo Civic Center Plaza"
+  address: "200 Civic Center Drive"
+  city: "Mission Viejo"
+  state: "CA"
+  zip: "92692"
+  url: "http://mvactivities.com"
+  phone: "949.830.7066"
+
+cooks-corner:
+  name: "Cook’s Corner"
+  address: "19152 E Santiago Canyon Rd"
+  city: "Trabuco Canyon"
+  state: "CA"
+  zip: "92679"
+  url: "http://cookscorners.com"
+  phone: "949.858.0266"
+
+durty-nellys-pub:
+  name: "Durty Nelly’s Pub"
+  address: "2915 Redhill Ave"
+  city: "Costa Mesa"
+  state: "CA"
+  zip: "92626"
+  url: "http://durtynellyscostamesa.com/"
+  phone: "17149571951"
+
+five-vines:
+  name: "Five Vines"
+  city: "San Juan Capistrano"
+  state: "CA"
+
+fratellos-italian-restaurant-and-bar:
+  name: "Fratello’s Italian Restaurant and Bar"
+  address: "31371 Niguel Rd"
+  city: "Laguna Niguel"
+  state: "CA"
+  phone: "949 661 1250"
+
+highway-39-event-center:
+  name: "Highway 39 Event Center"
+  address: "1563 S State College Blvd"
+  city: "Anaheim"
+  state: "CA"
+  zip: "92806"
+  url: "https://highway39.com/"
+
+house-of-blues:
+  name: "House of Blues"
+  address: "1530 Disneyland Dr"
+  city: "Anaheim"
+  state: "CA"
+  zip: "92802"
+  url: "http://www.houseofblues.com/venues/clubvenues/anaheim/"
+  phone: "(714) 778–BLUE (2583)"
+
+huntington-beach-elks-lodge:
+  name: "Huntington Beach Elks Lodge"
+  address: "7711 Talbert Ave"
+  city: "Huntington Beach"
+  state: "CA"
+  zip: "92648"
+  url: "http://hbelks.com"
+
+huntington-beach-harley-davidson:
+  name: "Huntington Beach Harley-Davidson"
+  address: "15080 Goldenwest Cir"
+  city: "Westminster"
+  state: "CA"
+  zip: "92683"
+  url: "https://www.hbharley.com/events/"
+  phone: "(714) 891-4300"
+
+laguna-cliffs-marriott:
+  name: "Laguna Cliffs Marriott"
+  address: "25135 Park Lantern"
+  city: "Dana Point"
+  state: "CA"
+  zip: "92629"
+  url: "http://www.marriott.com/hotels/travel/snadp-laguna-cliffs-marriott-resort-and-spa/"
+  phone: "(949) 661-5000"
+
+left-coast-brewing-company:
+  name: "Left Coast Brewing Company"
+  address: "1245 Puerta Del Sol"
+  city: "San Clemente"
+  state: "CA"
+  zip: "92673"
+  url: "http://leftcoastbrewing.com"
+  phone: "949.276.2699"
+
+long-beach-va-hospital:
+  name: "Long Beach VA Hospital"
+  city: "Long Beach"
+  state: "CA"
+  url: "http://www.longbeach.va.gov/"
+
+lucilles-bbq:
+  name: "Lucille’s BBQ"
+  address: "40748 Winchester Road Temecula, CA 92591"
+  city: "Temecula"
+  url: "http://www.lucillesbbq.com/"
+  phone: "951-719-RIBS (7427)"
+
+luna-rossa:
+  name: "Luna Rossa"
+  address: "2449 Park Ave"
+  city: "Tustin"
+  state: "CA"
+  zip: "92782"
+  url: "http://www.lunarossaristorante.com"
+  phone: "(714) 259-0861"
+
+luna-rossa-tustin:
+  name: "Luna Rossa"
+  address: "2449 Park Ave"
+  city: "Tustin"
+  state: "CA"
+  zip: "92782"
+  url: "http://lunarossatustin.com/"
+  phone: "(714) 259-0861"
+
+malones:
+  name: "Malone’s"
+  address: "604 East Dyer Road"
+  city: "Santa Ana"
+  state: "CA"
+  url: "http://www.myspace.com/malonesbar"
+  phone: "(714) 979-6000"
+
+mugs-away-saloon:
+  name: "Mugs Away Saloon"
+  address: "27324 Camino Capistrano Laguna Niguel, CA 92677"
+  city: "Laguna Niguel"
+  state: "CA"
+  phone: "(949) 582-9716"
+
+our-place:
+  name: "Our Place"
+  address: "24301 Muirlands Blvd"
+  city: "Lake Forest"
+  state: "CA"
+  zip: "92630"
+  url: "https://www.yelp.com/biz/our-place-lake-forest"
+  phone: "949.588.7522"
+
+renaissance-clubsport:
+  name: "Renaissance ClubSport"
+  address: "50 Enterprise"
+  city: "Aliso Viejo"
+  state: "CA"
+  zip: "92652"
+
+stefanos:
+  name: "Stefano’s"
+  address: "24781 Alicia Pkwy Ste A"
+  city: "Laguna Hills"
+  state: "CA"
+  zip: "92653"
+  url: "http://www.stefanoshams.com"
+  phone: "949-837-1426"
+
+sunset-bar-grill:
+  name: "Sunset Bar & Grill"
+  address: "34700 Pacific Coast Hwy"
+  city: "Capistrano Beach"
+  state: "CA"
+  zip: "92624"
+  url: "http://sunsetsbar.com/sunsets-capistrano-beach/"
+  phone: "(949) 276-8880"
+
+the-cantina-lounge:
+  name: "The Cantina Lounge"
+  address: "2736 Nutwood Ave"
+  city: "Fullerton"
+  state: "CA"
+  zip: "92831"
+
+the-cellar:
+  name: "The Cellar"
+  address: "156 Del Mar San Clemente CA. 92672"
+  city: "San Clemente"
+  state: "CA"
+  url: "http://www.thecellarsite.com/"
+  phone: "949.492.3663"
+
+the-coach-house:
+  name: "The Coach House"
+  address: "33157 Camino Capistrano"
+  city: "San Juan Capistrano"
+  state: "CA"
+  zip: "92765"
+  url: "http://www.thecoachhouse.com/"
+  phone: "(949) 496-8930"
+
+the-packing-district:
+  name: "The Packing District"
+  address: "440 S Anaheim Blvd"
+  city: "Anaheim"
+  state: "CA"
+  zip: "92805"
+  url: "http://anaheimpackingdistrict.com"
+
+the-sawdust-art-festival:
+  name: "The Sawdust Art Festival"
+  address: "935 Laguna Canyon Rd"
+  city: "Laguna Beach"
+  state: "CA"
+  zip: "92651"
+  url: "http://www.sawdustartfestival.org/"
+  phone: "(949) 494-3030"
+
+whole-foods-market-laguna-niguel:
+  name: "Whole Foods Market Laguna Niguel"
+  address: "23932 Aliso Creek Road"
+  city: "Laguna Niguel"
+  state: "CA"
+  zip: "92677"
+  url: "http://www.wholefoodsmarket.com/stores/lagunaniguel"
+  phone: "949.900.5830"
+
+whole-foods-market-tustin:
+  name: "Whole Foods Market Tustin"
+  address: "2847 Park Ave."
+  city: "Tustin"
+  state: "CA"
+  zip: "92782"
+  url: "http://www.wholefoodsmarket.com/stores/tustin"
+  phone: "714.566.7650"
+
+yorba-linda-country-club:
+  name: "Yorba Linda Country Club"
+  address: "19400 Mountain View Avenue"
+  city: "Yorba Linda"
+  state: "CA"
+  zip: "92886"
+  url: "https://www.yorbalindaclub.com"
+  phone: "(714) 779-2461"

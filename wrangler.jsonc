@@ -1,0 +1,17 @@
+// Cloudflare Workers configuration: a static-assets-only Worker (no script).
+// Cloudflare serves the Hugo build in ./public directly from its edge.
+// Docs: https://developers.cloudflare.com/workers/static-assets/
+{
+  "name": "drewsblues",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./public",
+    // Missing URLs get public/404.html with a real 404 status.
+    "not_found_handling": "404-page",
+    // Hugo writes /about/index.html; serve it at /about/ and redirect /about.
+    "html_handling": "auto-trailing-slash"
+  },
+  // Kept on for pull request previews; _headers marks workers.dev noindex.
+  "workers_dev": true,
+  "preview_urls": true
+}
