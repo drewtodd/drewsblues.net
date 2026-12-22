@@ -11,6 +11,9 @@
     // Hugo writes /about/index.html; serve it at /about/ and redirect /about.
     "html_handling": "auto-trailing-slash"
   },
+  "routes": [
+    { "pattern": "drewsblues.net", "custom_domain": true }
+  ],
   // Kept on for pull request previews; _headers marks workers.dev noindex.
   "workers_dev": true,
   "preview_urls": true
