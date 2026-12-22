@@ -67,3 +67,11 @@ It needs two repository secrets: `CLOUDFLARE_API_TOKEN` and
 - Fonts are Lobster (SIL OFL) and Droid Sans (Apache 2.0), self-hosted; the
   licences are in `static/fonts/`.
 - Email for the domain is on DreamHost and has nothing to do with this repo.
+
+### Cloudflare API token
+
+`CLOUDFLARE_API_TOKEN` is the Cloudflare token `github-actions-drewsblues`
+(Edit Cloudflare Workers template, Drew Laboratories account and zones). It
+**expires around December 21, 2027**: create a new one before then and run
+`gh secret set CLOUDFLARE_API_TOKEN -R drewtodd/drewsblues.net`, or deploys
+will fail.
