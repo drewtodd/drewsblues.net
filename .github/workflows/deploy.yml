@@ -202,6 +202,22 @@ jobs:
           name: site
           path: public
 
+      # Previews need the Worker to exist. The very first time, create it
+      # with a blank, unindexed placeholder; the real site goes live only
+      # when the pull request is merged.
+      - name: Create the Worker if it doesn't exist yet
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if npx --yes wrangler@${WRANGLER_VERSION} deployments list >/dev/null 2>&1; then
+            echo "Worker exists."
+          else
+            mkdir -p placeholder
+            printf '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>drewsblues.net</title></head><body></body></html>\n' > placeholder/index.html
+            npx --yes wrangler@${WRANGLER_VERSION} deploy --assets placeholder --message "Placeholder to create the Worker"
+          fi
+
       - name: Upload preview version
         id: upload
         uses: cloudflare/wrangler-action@v4
