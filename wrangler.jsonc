@@ -12,6 +12,9 @@
     "html_handling": "auto-trailing-slash"
   },
   // Kept on for pull request previews; _headers marks workers.dev noindex.
+  "routes": [
+    { "pattern": "drewsblues.net", "custom_domain": true }
+  ],
   "workers_dev": true,
   "preview_urls": true
 }
